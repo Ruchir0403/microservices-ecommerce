@@ -1,0 +1,27 @@
+global:
+  scrape_interval: 15s
+  evaluation_interval: 15s
+
+rule_files:
+  # - "first_rules.yml"
+
+scrape_configs:
+  - job_name: 'prometheus'
+    static_configs:
+      - targets: ['localhost:9090']
+
+  - job_name: 'microservices'
+    static_configs:
+      - targets: 
+        - 'auth-service:3001'
+        - 'order-service:3002'
+        - 'product-service:3003'
+        - 'notification-service:3004'
+        - 'email-service:3005'
+        - 'health-aggregator:8080'
+    metrics_path: /health
+    scrape_interval: 10s
+
+  - job_name: 'node-exporter'
+    static_configs:
+      - targets: ['node-exporter:9100']
