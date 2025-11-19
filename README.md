@@ -3,15 +3,15 @@
 A full-stack, event-driven microservices e-commerce platform built with modern technologies. Features containerized services, real-time communication, and production-ready architecture.
 
 ## 📋 Table of Contents
-- [Architecture Overview](#architecture-overview)
-- [Tech Stack](#tech-stack)
-- [Features](#features)
-- [Quick Start](#quick-start)
-- [API Documentation](#api-documentation)
-- [Monitoring & Logging](#monitoring--logging)
-- [Development](#development)
-- [Deployment](#deployment)
-- [Project Structure](#project-structure)
+- [Architecture Overview]
+- [Tech Stack]
+- [Features]
+- [Quick Start]
+- [API Documentation]
+- [Monitoring & Logging]
+- [Development]
+- [Deployment]
+- [Project Structure]
 
 ## 🏗️ Architecture Overview
 
